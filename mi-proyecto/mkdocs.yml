@@ -1,1 +1,16 @@
-site_name: My Docs
+site_name: Documentación de MkDocs
+
+theme:
+  name: material
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Configuración: configuracion.md

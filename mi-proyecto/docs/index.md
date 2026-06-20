@@ -1,17 +1,10 @@
-# Welcome to MkDocs
+# Bienvenido
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Esta documentación explica cómo trabajar con MkDocs.
 
-## Commands
+![Logo MkDocs](img/mkdocs.jpg)
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+Consulta la sección de [Instalación](instalacion.md).
 
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+!!! tip
+    Utiliza entornos virtuales para aislar dependencias.
